@@ -1,1 +1,4 @@
-# Scrimba-React-Projects
+# Projects created during the Learn React course on Scrimba
+
+1. [Digital business card](https://deluxe-granita-dc3888.netlify.app/)
+   view code [here](https://github.com/MusabXD/digital-business-card)
